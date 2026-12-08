@@ -1,8 +1,8 @@
 class Scm < Formula
   desc "TUI for Cardano blockchain interactions"
   homepage "https://github.com/Kingpin-Apps/swift-cardano-multitool"
-  url "https://github.com/Kingpin-Apps/swift-cardano-multitool/releases/download/0.22.14/scm-0.22.14-macos-universal.tar.gz"
-  sha256 "736c8959eaa5970b103371808e054c9d83b7cff3dc81c5ba19992f8bf5314216"
+  url "https://github.com/Kingpin-Apps/swift-cardano-multitool/releases/download/0.23.0/scm-0.23.0-macos-universal.tar.gz"
+  sha256 "3e225197b663ca7d40fb951edf8298bda230aea945145dd8d04a9e18a2cd6dea"
   license "MIT"
 
   depends_on macos: :sequoia
