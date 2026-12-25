@@ -2,8 +2,7 @@ cask "pooltool" do
   version "4.0.3"
   sha256 "ea626c29dae64fda210a7c64133b36e06a236aa6a7115b1a9005e92b24bf8487"
 
-  url "https://github.com/Kingpin-Apps/homebrew-tap/releases/download/pooltool-v#{version}/PoolTool-#{version}.dmg",
-      verified: "github.com/Kingpin-Apps/homebrew-tap/"
+  url "https://github.com/Kingpin-Apps/homebrew-tap/releases/download/pooltool-v#{version}/PoolTool-#{version}.dmg"
   name "PoolTool"
   desc "Cardano stake pool explorer"
   homepage "https://pooltool.io/"
