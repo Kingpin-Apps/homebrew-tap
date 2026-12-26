@@ -10,10 +10,13 @@ jobs:
   test-bot:
     strategy:
       matrix:
-        os: [ macos-15-intel, macos-26 ]
-        include:
-          - os: ubuntu-latest
-            container: ghcr.io/homebrew/brew:main
+        # A push only needs the tap syntax check, which covers every platform from
+        # Linux. The Macs build formulae, so they run on pull requests only: their
+        # runners are scarce, and a job that never gets one fails the run.
+        include: >-
+          ${{ fromJSON(github.event_name == 'pull_request'
+          && '[{"os":"ubuntu-latest","container":"ghcr.io/homebrew/brew:main"},{"os":"macos-15-intel"},{"os":"macos-26"}]'
+          || '[{"os":"ubuntu-latest","container":"ghcr.io/homebrew/brew:main"}]') }}
     runs-on: ${{ matrix.os }}
     container: ${{ matrix.container }}
     permissions:
