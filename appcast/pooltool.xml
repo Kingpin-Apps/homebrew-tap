@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>PoolTool</title>
+        <item>
+            <title>4.1.0</title>
+            <pubDate>Tue, 29 Dec 2026 10:25:05 -0500</pubDate>
+            <sparkle:version>74</sparkle:version>
+            <sparkle:shortVersionString>4.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/Kingpin-Apps/homebrew-tap/releases/download/pooltool-v4.1.0/PoolTool-4.1.0.dmg" length="4935877" type="application/octet-stream" sparkle:edSignature="zVR8ULQOr9jKVkh+Q7X2TlBYmz3riMnURSpepd9tUIjfop5kwQV1mDZ2DJDsy1vfoirXcHyA/OddI4yiRxcRCQ=="/>
+        </item>
+    </channel>
+</rss>
