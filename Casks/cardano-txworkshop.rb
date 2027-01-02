@@ -1,6 +1,6 @@
 cask "cardano-txworkshop" do
-  version "0.7.0"
-  sha256 "08b26b2f6ede606990a236fd99c3d64f89eb7c6807c1fdcaaf1e3da0f6d69825"
+  version "0.8.0"
+  sha256 "4c60673281508639f8537475979fed37dd188d0db608ae7d778a5f076d164338"
 
   url "https://github.com/Kingpin-Apps/swift-cardano-txworkshop/releases/download/v#{version}/CardanoTxWorkshop-#{version}.dmg"
   name "TxWorkshop"
